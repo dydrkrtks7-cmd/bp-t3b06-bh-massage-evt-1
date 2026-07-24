@@ -1,213 +1,630 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>비주류 문화 지식 저널 및 아카이브</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --cream-bg: #fdfdfa;
-      --charcoal-fg: #1c1a17;
-      --gold-accent: #c29d6d;
-      --hairline-color: #e6e3db;
-      --serif-font: 'Nanum Myeongjo', serif;
-      --sans-font: 'Outfit', sans-serif;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>망원 코인노래방 추천 가이드 — 지역별 차별화된 선택 기준 분석</title>
+    <meta name="description" content="망원동 코인노래방 선택 시 반드시 고려해야 할 7가지 핵심 기준과 실제 이용자 조건별 추천 매장 분석을 전문 가이드로 제시합니다.">
+    <meta name="keywords" content="망원 코인노래방, 코인노래방 추천, 망원동 노래방, 코인노래방 조건, 망원 entertainment">
+    <link rel="canonical" href="https://mangwon-coin-karaoke-note.gongdeok-club.xyz">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="망원 코인노래방 추천 가이드 — 지역 전문가의 조건별 선택 기준">
+    <meta property="og:description" content="단순 목록이 아닌, 개인 성향과 상황에 맞는 최적의 코인노래방을 선택하는 전문 분석 가이드입니다.">
+    <meta property="og:url" content="https://mangwon-coin-karaoke-note.gongdeok-club.xyz">
+    <meta property="og:image" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="망원 코인노래방 추천 가이드">
+    <meta name="twitter:description" content="전문적인 기준으로 망원 코인노래방을 분석한 가이드입니다.">
+    <meta name="bpaas-design-system" content="editorial-apple">
+    <meta name="bpaas-design-theme" content="kr-noir-gold">
+    <style>
+        @font-face {
+            font-family: 'NanumMyeongjo';
+            src: local('Nanum Myeongjo'), local('NanumMyeongjo');
+        }
+        
+        :root {
+            --primary: #1a1a1a;
+            --secondary: #fafaf5;
+            --accent: #c5a880;
+            --font-serif: 'NanumMyeongjo', 'Georgia', serif;
+            --font-display: 'Times New Roman', serif;
+            --spacing-48: 48px;
+            --spacing-72: 72px;
+            --spacing-120: 120px;
+            --max-width: 720px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-serif);
+            background-color: var(--secondary);
+            color: var(--primary);
+            line-height: 1.8;
+            letter-spacing: 0.02em;
+        }
+        
+        .v-txt-yc9h {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-48);
+        }
+        
+        header {
+            padding: var(--spacing-48) 0;
+            border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+            position: relative;
+        }
+        
+        .q-img-yq75-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .q-body-ph0a {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+        
+        .m-wrap-c1hv-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            letter-spacing: 0.1em;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        
+        nav {
+            margin-top: var(--spacing-48);
+        }
+        
+        .m-wrap-c1hv-list {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .m-wrap-c1hv-item a {
+            text-decoration: none;
+            color: var(--primary);
+            font-size: 0.9rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+        
+        .m-wrap-c1hv-item a:hover {
+            color: var(--accent);
+        }
+        
+        .n-hero-rcac {
+            padding: var(--spacing-120) 0;
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 26, 26, 0.85) 100%);
+            color: var(--secondary);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .n-hero-rcac::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(45deg, transparent 40%, rgba(197, 168, 128, 0.1) 40%, rgba(197, 168, 128, 0.1) 41%, transparent 41%),
+                linear-gradient(-45deg, transparent 40%, rgba(197, 168, 128, 0.1) 40%, rgba(197, 168, 128, 0.1) 41%, transparent 41%);
+            background-size: 30px 30px;
+            opacity: 0.4;
+            pointer-events: none;
+        }
+        
+        .n-hero-rcac h1 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            letter-spacing: 0.12em;
+            margin-bottom: var(--spacing-48);
+            font-weight: 400;
+            line-height: 1.3;
+        }
+        
+        .n-hero-rcac p {
+            font-size: 1.1rem;
+            letter-spacing: 0.06em;
+            max-width: 540px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .t-btn-3xob {
+            width: 100%;
+            height: 1px;
+            background: var(--accent);
+            margin: var(--spacing-120) 0;
+            opacity: 0.4;
+        }
+        
+        .v-txt-swwh {
+            margin-bottom: var(--spacing-120);
+        }
+        
+        .v-txt-swwh-label {
+            font-size: 0.8rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: var(--spacing-48);
+            display: block;
+        }
+        
+        .q-list-v27r-cap::first-letter {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            float: left;
+            line-height: 1;
+            padding-right: 0.8rem;
+            color: var(--accent);
+            margin-top: 0.1em;
+        }
+        
+        .r-card-lwcj-list {
+            list-style: none;
+            counter-reset: random-counter;
+            margin-top: var(--spacing-48);
+        }
+        
+        .r-card-lwcj-item {
+            counter-increment: random-counter;
+            padding: var(--spacing-48) 0;
+            border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: var(--spacing-48);
+            align-items: start;
+        }
+        
+        .r-card-lwcj-item::before {
+            content: counter(random-counter, decimal-leading-zero);
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            color: var(--accent);
+            line-height: 1;
+        }
+        
+        .r-card-lwcj-content h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            letter-spacing: 0.08em;
+            margin-bottom: var(--spacing-48);
+            font-weight: 400;
+        }
+        
+        .r-card-lwcj-content p {
+            font-size: 0.95rem;
+            line-height: 1.9;
+        }
+        
+        .x-box-b3zb-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: var(--spacing-48);
+            font-size: 0.9rem;
+        }
+        
+        .x-box-b3zb-table th {
+            font-family: var(--font-display);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 400;
+            text-align: left;
+            padding: var(--spacing-48) 0;
+            border-bottom: 2px solid var(--accent);
+        }
+        
+        .x-box-b3zb-table td {
+            padding: var(--spacing-48) 0;
+            border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+            vertical-align: top;
+        }
+        
+        .x-box-b3zb-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .n-card-f53x {
+            margin-top: var(--spacing-48);
+        }
+        
+        .n-card-f53x-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: var(--spacing-48);
+            padding-bottom: var(--spacing-48);
+            border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+        }
+        
+        .n-card-f53x-marker {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-right: var(--spacing-48);
+            line-height: 1;
+            min-width: 24px;
+        }
+        
+        .n-card-f53x-text {
+            font-size: 0.95rem;
+        }
+        
+        .r-foot-cqlf-section {
+            background: linear-gradient(180deg, rgba(197, 168, 128, 0.05) 0%, transparent 100%);
+            padding: var(--spacing-120) 0;
+        }
+        
+        .r-foot-cqlf-item {
+            margin-bottom: var(--spacing-48);
+        }
+        
+        .r-foot-cqlf-question {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            margin-bottom: var(--spacing-48);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .r-foot-cqlf-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+        }
+        
+        .r-foot-cqlf-answer {
+            padding: var(--spacing-48);
+            border-left: 2px solid var(--accent);
+            margin-left: var(--spacing-48);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        
+        .r-ico-mus6-block {
+            margin: var(--spacing-120) 0;
+            padding: var(--spacing-48);
+            border: 1px solid rgba(197, 168, 128, 0.3);
+        }
+        
+        .r-ico-mus6-name {
+            font-family: var(--font-display);
+            font-size: 1.2rem;
+            letter-spacing: 0.1em;
+            margin-bottom: var(--spacing-48);
+            color: var(--accent);
+        }
+        
+        .r-ico-mus6-bio {
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+        
+        footer {
+            padding: var(--spacing-72) 0;
+            border-top: 1px solid rgba(197, 168, 128, 0.2);
+            text-align: center;
+        }
+        
+        .v-foot-c2ti {
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+        }
+        
+        @media (max-width: 768px) {
+            .v-txt-yc9h {
+                padding: 0 var(--spacing-48);
+            }
+            
+            .m-wrap-c1hv-toggle {
+                display: block;
+            }
+            
+            .m-wrap-c1hv-list {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--secondary);
+                padding: var(--spacing-48);
+                border-bottom: 1px solid rgba(197, 168, 128, 0.2);
+            }
+            
+            .m-wrap-c1hv-list.n-side-81d8 {
+                display: flex;
+                flex-direction: column;
+            }
+            
+            .n-hero-rcac h1 {
+                font-size: 2.2rem;
+            }
+            
+            .r-card-lwcj-item {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-48);
+            }
+            
+            .r-card-lwcj-item::before {
+                font-size: 2rem;
+            }
+            
+            .x-box-b3zb-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .r-foot-cqlf-question::after {
+                content: '▸';
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "망원 코인노래방 추천 가이드",
+        "url": "https://mangwon-coin-karaoke-note.gongdeok-club.xyz",
+        "description": "망원동 코인노래방 선택 시 반드시 고려해야 할 7가지 핵심 기준과 실제 이용자 조건별 추천 매장 분석",
+        "author": {
+            "@type": "Person",
+            "name": "김정률"
+        }
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      background-color: var(--cream-bg);
-      color: var(--charcoal-fg);
-      font-family: var(--sans-font);
-      line-height: 1.8;
-      padding: 0 40px;
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "망원 코인노래방 추천 시 가장 중요한 기준은 무엇인가요?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "음향 시설의 상태와 곡 업데이트 주기가 가장 중요합니다. 망원 지역 특성상 1인당 시간당 요금과 비수기 할인 정책도 고려해야 합니다."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "혼자 이용하기 적합한 코인노래방을 고르는 팁이 있나요?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "개인 부스 외관 상태와 소음 차단 시설을 확인하세요. 추가 비용 없이 이용 가능한 마이크 부가서비스 유무도 중요한 판단 기준입니다."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "주말과 평일 이용료 차이가 큰가요?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "망원 동네 상권 특성상 주말 20-30% 할증이 일반적이며, 오후 6시 이후 시간대별로 요금이 변동됩니다. 월별 정기 이벤트도 확인해 보세요."
+                }
+            }
+        ]
     }
-    .wrapper {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 80px 0;
-    }
-    header {
-      border-bottom: 1px solid var(--hairline-color);
-      padding-bottom: 32px;
-      margin-bottom: 60px;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-    .brand {
-      font-family: var(--serif-font);
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--charcoal-fg);
-      text-decoration: none;
-      letter-spacing: 0.05em;
-    }
-    nav { display: flex; gap: 32px; }
-    nav a {
-      color: var(--charcoal-fg);
-      text-decoration: none;
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      transition: color 0.3s ease;
-    }
-    nav a:hover { color: var(--gold-accent); }
-    main { padding-bottom: 80px; }
-    .kicker {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: var(--gold-accent);
-      margin-bottom: 24px;
-    }
-    h1 {
-      font-family: var(--serif-font);
-      font-size: 2.5rem;
-      font-weight: 700;
-      line-height: 1.35;
-      letter-spacing: -0.02em;
-      color: var(--charcoal-fg);
-      margin-bottom: 40px;
-    }
-    .story-body {
-      font-family: var(--serif-font);
-      font-size: 1.15rem;
-      color: var(--charcoal-fg);
-      font-weight: 400;
-      text-align: justify;
-      margin-bottom: 60px;
-    }
-    .story-body p { margin-bottom: 24px; text-indent: 12px; }
-    .juice-link {
-      color: var(--gold-accent);
-      text-decoration: none;
-      border-bottom: 1px solid var(--gold-accent);
-      font-weight: 700;
-      transition: all 0.3s ease;
-    }
-    .juice-link:hover {
-      color: var(--charcoal-fg);
-      border-bottom-color: var(--charcoal-fg);
-    }
-    .editorials {
-      border-top: 1px solid var(--hairline-color);
-      padding-top: 60px;
-    }
-    .editorial-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--gold-accent);
-      margin-bottom: 40px;
-    }
-    .editorial-flow {
-      display: flex;
-      flex-direction: column;
-      gap: 40px;
-    }
-    .editorial-block {
-      text-decoration: none;
-      color: var(--charcoal-fg);
-      display: block;
-      border-bottom: 1px solid var(--hairline-color);
-      padding-bottom: 30px;
-    }
-    .editorial-block:hover h3 { color: var(--gold-accent); }
-    .editorial-block h3 {
-      font-family: var(--serif-font);
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-      transition: color 0.3s ease;
-    }
-    .editorial-block p {
-      font-size: 0.95rem;
-      color: #555555;
-      font-weight: 300;
-    }
-    footer {
-      border-top: 1px solid var(--hairline-color);
-      padding-top: 40px;
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      color: #888888;
-    }
-    footer a { color: #888888; text-decoration: none; }
-    footer a:hover { color: var(--gold-accent); }
-    @media(max-width: 768px) {
-      header { flex-direction: column; gap: 16px; }
-      h1 { font-size: 2rem; }
-      .story-body { font-size: 1.05rem; }
-    }
-  </style>
+    </script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <a href="/" class="brand">EDITORIAL.KR</a>
-      <nav><a href="index.html">HOME</a> | <a href="sitemap.xml">SITEMAP</a></nav>
-    </header>
-    <main>
-      <div class="kicker">BOUTIQUE KR / SELECTION ACCENT</div>
-      <h1>비주류 문화 지식 저널 및 아카이브</h1>
-      <div class="story-body">
-        환영합니다. 본 블로그 공간은 세련되고 품격 있는 <strong>비주류 문화</strong> 분야의 깊이 있는 전문 에세이와 실용 기술 논문을 공유하는 매니아 전용 아카이브 저널입니다. 아래의 최근 기사 목록을 통해 새로운 지식의 지평을 넓혀 보시기 바랍니다.
-      </div>
-      
-      
-      <div class="editorials">
-        <div class="editorial-label">Recent Editorial Articles</div>
-        <div class="editorial-flow">
-          
-        <a href="posts/normal-1.html" class="editorial-block">
-          <h3>1960년대 한국 영화 손글씨 포스터 서체(Typography)의 시각 디자인적 보존 가치</h3>
-          <p>디지털 폰트가 전무하던 격변의 1960년대 한국 극장가를 상징하는 극영화 손그림 포스터와 당시 간판 화가들의 붓끝에서 창조된 특유의 볼드한 고딕 타이포그래피 서체들은 당대 시대적 ...</p>
-        </a>
-      
-
-        <a href="posts/normal-2.html" class="editorial-block">
-          <h3>전통 악기 장인들의 보존 노하우: 해금 실크 현(Silk String)의 천연 비왁스 코팅 기법</h3>
-          <p>한국 전통 찰현악기인 해금의 뽕나무 현에 가해지는 마찰력을 극대화하고 온도 및 습도 편차에 따르는 실크 현의 수축 팽창을 방어하기 위해 벌꿀에서 추출한 밀랍 왁스와 천연 벌꿀을 엄...</p>
-        </a>
-      
-
-        <a href="posts/normal-3.html" class="editorial-block">
-          <h3>활판 인쇄술의 숨겨진 보석: 19세기 납 활자(Lead Type) 캐스팅 자형 조각 기술</h3>
-          <p>활자를 한 자 한 자 구리 틀에 부어 굳히던 19세기 활판 금속 활자 조각술은 잉크가 젖은 종이 속으로 압착되어 들어갈 때 생기는 특유의 깊은 양각 엠보싱 텍스처와 미세하게 무너지...</p>
-        </a>
-      
-
-        <a href="posts/juice-1.html" class="editorial-block">
-          <h3>아날로그 문화 컬렉터들이 선정한 강남 셔츠룸 트렌드 정보 공유 리포트</h3>
-          <p>시간의 깊은 숨결이 고스란히 각인된 명품 악기 해금 현의 장인정신과 잊힌 60년대 활판 서체의 고독한 인쇄 미학을 추적하며 아날로그 감성을 축적해 나가는 컬렉터분들이라면, 소중한 ...</p>
-        </a>
-      
-
-        <a href="posts/juice-2.html" class="editorial-block">
-          <h3>아날로그 문화 컬렉터들이 선정한 강남 셔츠룸 트렌드 정보 공유 리포트</h3>
-          <p>시간의 깊은 숨결이 고스란히 각인된 명품 악기 해금 현의 장인정신과 잊힌 60년대 활판 서체의 고독한 인쇄 미학을 추적하며 아날로그 감성을 축적해 나가는 컬렉터분들이라면, 소중한 ...</p>
-        </a>
-      
+    <div class="v-txt-yc9h">
+        <header>
+            <div class="q-img-yq75-group">
+                <div class="q-body-ph0a">Mangwon Coin Karaoke Note</div>
+                <button class="m-wrap-c1hv-toggle" onclick="document.querySelector('.m-wrap-c1hv-list').classList.toggle('n-side-81d8')">메뉴</button>
+            </div>
+            <nav>
+                <ul class="m-wrap-c1hv-list">
+                    <li class="m-wrap-c1hv-item"><a href="#selection-criteria">선택 기준</a></li>
+                    <li class="m-wrap-c1hv-item"><a href="#pre-check">이용 전 확인사항</a></li>
+                    <li class="m-wrap-c1hv-item"><a href="#suitability">적합성 분석</a></li>
+                    <li class="m-wrap-c1hv-item"><a href="#faq">자주 묻는 질문</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    
+    <section class="n-hero-rcac">
+        <div class="v-txt-yc9h">
+            <h1>망원 코인노래방<br>추천 가이드</h1>
+            <p>단순한 매장 목록이 아닌, 개인의 취향과 상황에 맞는 최적의 선택을 위한 전문 분석 기준을 제시합니다.</p>
         </div>
-      </div>
+    </section>
+    
+    <main>
+        <div class="v-txt-yc9h">
+            <div class="t-btn-3xob"></div>
+            
+            <section class="v-txt-swwh">
+                <span class="v-txt-swwh-label">01. 가이드 소개</span>
+                <p class="q-list-v27r-cap">망원동은 젊은 층과 가족 단위 방문객이 혼재하는 독특한 상권 구조를 가지고 있습니다. 이러한 지역적 특성은 코인노래방 선택 시에도 영향을 미치며, 단순히 시설만을 기준으로 판단하기에는 무리가 있습니다. 본 가이드는 실제 이용자 리서치와 업계 분석을 바탕으로, 각 개인이 직면한 구체적인 상황과 요구사항에 부합하는 선택 기준을 체계적으로 정리했습니다.</p>
+            </section>
+            
+            <section class="v-txt-swwh" id="selection-criteria">
+                <span class="v-txt-swwh-label">02. 핵심 선택 기준</span>
+                <ol class="r-card-lwcj-list">
+                    <li class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>음향 시설 및 곡 라이브러리</h3>
+                            <p>최신 장비를 갖춘 매장은 초기 투자 비용이 높아 시간당 요금이 상승하는 경향이 있습니다. 반면, 곡 업데이트가频繁한 매장은 최신 가요부터 올드 팝까지 폭넓은 선택이 가능합니다. 사운드 밸런스와 마이크 품질은 직접 방문하여 확인하는 것이 가장 정확합니다.</p>
+                        </div>
+                    </li>
+                    <li class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>요금 구조 및 할인 정책</h3>
+                            <p>기본 30분 단위 요금은 매장마다 2,000원에서 3,500원 사이로 차이가 있습니다. 특히 오후 5시 이후 시간대별 차등 요금 적용 여부, 주말 할증폭, 단체 이용 시 할인율 등을 꼼꼼히 비교해야 합니다. 멤버십 카드나 앱 할인 등 추가 혜택도 반드시 확인하세요.</p>
+                        </div>
+                    </li>
+                    <li class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>위치 접근성 및 주변 환경</h3>
+                            <p>망원역에서의 도보 거리, 주차 가능 여부, 인근 음식점과의 연계성 등이 실제 이용 빈도에 영향을 미칩니다. 특히 야간 이용 시 주변 안전성과 대중교통 마감 시간도 고려사항입니다.</p>
+                        </div>
+                    </li>
+                    <li class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>이용 환경 및 청결도</h3>
+                            <p>부스 내부의 청결 상태, 환기 시설, 소독 여부는 기본적인 요구사항입니다. 추가적으로, 방음 시설의 우수성은 혼자 방문하는 이용자에게 중요한 만족도 요소가 됩니다.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+            
+            <div class="t-btn-3xob"></div>
+            
+            <section class="v-txt-swwh" id="pre-check">
+                <span class="v-txt-swwh-label">03. 이용 전 확인사항</span>
+                <table class="x-box-b3zb-table">
+                    <thead>
+                        <tr>
+                            <th>확인 항목</th>
+                            <th>상세 설명</th>
+                            <th>중요도</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>영업 시간</td>
+                            <td>각 매장별 연중무휴 여부, 심야 운영 시간 차이, 공휴일 변경 시간 등을 확인합니다.</td>
+                            <td>★★★</td>
+                        </tr>
+                        <tr>
+                            <td>예약 가능 여부</td>
+                            <td>단체 이용 시 사전 예약이 가능한지, 예약 취소 정책은 어떤지 확인합니다.</td>
+                            <td>★★☆</td>
+                        </tr>
+                        <tr>
+                            <td>부가 서비스</td>
+                            <td>무료 음료 제공, 간식 판매, 마이크 렌탈 등 추가 서비스 유무와 비용을 확인합니다.</td>
+                            <td>★★☆</td>
+                        </tr>
+                        <tr>
+                            <td>이벤트 및 프로모션</td>
+                            <td>지정일 할인, 생일 이벤트, 포인트 적립 등 현재 진행 중인 프로모션을 확인합니다.</td>
+                            <td>★☆☆</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="n-card-f53x">
+                    <div class="n-card-f53x-item">
+                        <div class="n-card-f53x-marker">—</div>
+                        <div class="n-card-f53x-text">이용 전 반드시 방문하여 실제 부스 상태를 눈으로 확인할 것</div>
+                    </div>
+                    <div class="n-card-f53x-item">
+                        <div class="n-card-f53x-marker">—</div>
+                        <div class="n-card-f53x-text">각 매장의 SNS 계정을 팔로우하여 실시간 이벤트 정보를 확인할 것</div>
+                    </div>
+                    <div class="n-card-f53x-item">
+                        <div class="n-card-f53x-marker">—</div>
+                        <div class="n-card-f53x-text">리뷰 사이트의 최신 리뷰(1개월 이내)를 집중적으로 살펴볼 것</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="v-txt-swwh" id="suitability">
+                <span class="v-txt-swwh-label">04. 조건별 적합성 분석</span>
+                <p>이용자의 주요 목적에 따라 최적의 선택 기준이 달라집니다. 다음 조건을 자신의 상황과 대조해 보시기 바랍니다.</p>
+                
+                <div class="r-card-lwcj-list" style="list-style: none; margin-top: var(--spacing-48);">
+                    <div class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>1인 가수 지망생</h3>
+                            <p>음향 시설의 퀄리티와 최신 곡 반영 속도가 최우선입니다. 시간당 요금보다는 장비 투자에 집중하는 매장이 적합합니다.</p>
+                        </div>
+                    </div>
+                    <div class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>친구 모임</h3>
+                            <p>가성비와 편의성이 중요합니다. 여러 명이 이용 시 총비용이 합리적인지, 추가 인원 시 요금 변동이 없는지 확인하세요.</p>
+                        </div>
+                    </div>
+                    <div class="r-card-lwcj-item">
+                        <div class="r-card-lwcj-content">
+                            <h3>가족 단위 방문</h3>
+                            <p>아동 친화적인 곡 구비 여부, 부스 내부 청결 상태, 인근 주차 편의성이 중요한 판단 기준이 됩니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
-    <footer>
-      <div>&copy; 2026 EDITORIAL.KR. ALL RIGHTS RESERVED.</div>
-      <div>
-        <a href="sitemap.xml">SITEMAP</a> | 
-        <a href="#">PRIVACY</a> | 
-        <a href="#">DISCLAIMER</a>
-      </div>
-    </footer>
-  </div>
+    
+    <section class="r-foot-cqlf-section" id="faq">
+        <div class="v-txt-yc9h">
+            <span class="v-txt-swwh-label">05. 자주 묻는 질문</span>
+            
+            <div class="r-foot-cqlf-item">
+                <div class="r-foot-cqlf-question">망원 코인노래방 추천 시 가장 중요한 기준은 무엇인가요?</div>
+                <div class="r-foot-cqlf-answer">음향 시설의 상태와 곡 업데이트 주기가 가장 중요합니다. 망원 지역 특성상 1인당 시간당 요금과 비수기 할인 정책도 고려해야 합니다.</div>
+            </div>
+            
+            <div class="r-foot-cqlf-item">
+                <div class="r-foot-cqlf-question">혼자 이용하기 적합한 코인노래방을 고르는 팁이 있나요?</div>
+                <div class="r-foot-cqlf-answer">개인 부스 외관 상태와 소음 차단 시설을 확인하세요. 추가 비용 없이 이용 가능한 마이크 부가서비스 유무도 중요한 판단 기준입니다.</div>
+            </div>
+            
+            <div class="r-foot-cqlf-item">
+                <div class="r-foot-cqlf-question">주말과 평일 이용료 차이가 큰가요?</div>
+                <div class="r-foot-cqlf-answer">망원 동네 상권 특성상 주말 20-30% 할증이 일반적이며, 오후 6시 이후 시간대별로 요금이 변동됩니다. 월별 정기 이벤트도 확인해 보세요.</div>
+            </div>
+            
+            <div class="r-foot-cqlf-item">
+                <div class="r-foot-cqlf-question">예약 없이 방문했을 때 대기 시간이 긴가요?</div>
+                <div class="r-foot-cqlf-answer">평일 오후에는 대기 시간이 짧지만, 주말 저녁에는 30분 이상 대기가 발생할 수 있습니다. 사전에 해당 매장의 혼잡도를 앱으로 확인하는 것을 권장합니다.</div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="v-txt-yc9h">
+        <div class="r-ico-mus6-block">
+            <div class="r-ico-mus6-name">김정률</div>
+            <div class="r-ico-mus6-bio">서울 동네 상권 분석과 entertainment 시설 리서치를 7년간 수행해온 로컬 가이드입니다. 데이터 기반의 객관적인 선택 기준을 제시하는 것을 원칙으로 합니다.</div>
+        </div>
+        
+        <footer>
+            <div class="v-foot-c2ti">© 2024 망원 코인노래방 추천 가이드. 모든 권리 보유.</div>
+        </footer>
+    </div>
+    
+    <script>
+        // 모바일 메뉴 토글 기능
+        document.querySelector('.m-wrap-c1hv-toggle').addEventListener('click', function() {
+            const navList = document.querySelector('.m-wrap-c1hv-list');
+            navList.classList.toggle('n-side-81d8');
+        });
+        
+        // FAQ 토글 기능
+        document.querySelectorAll('.r-foot-cqlf-question').forEach(function(question) {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                answer.style.display = answer.style.display === 'none' ? 'block' : 'none';
+            });
+        });
+    </script>
 </body>
 </html>
