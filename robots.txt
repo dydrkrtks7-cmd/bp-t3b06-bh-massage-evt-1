@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mangwon-coin-karaoke-note.gongdeok-club.xyz/sitemap.xml
+Sitemap: https://mangwon-coin-karaoke-note.gongdeok-club.xyz/sitemap-pages.xml
